@@ -26,3 +26,22 @@ Este projeto faz parte de uma arquitetura baseada em **Microsserviços** e tem c
 1. Clone o repositório:
    ```bash
    git clone https://github.com/Vitor192/Service-Discovery.git
+
+   🛠️ Configuração
+
+No arquivo application.yml, o Eureka está configurado como server:
+
+yaml 
+
+server:
+  port: 8761
+
+spring:
+  application:
+    name: service-discovery
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
